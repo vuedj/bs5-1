@@ -1,0 +1,4 @@
+{
+  "ignore": ["H021", "H023", "H030"],
+  "single_attribute_per_line": true
+}
