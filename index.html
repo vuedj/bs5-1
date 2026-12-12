@@ -4,7 +4,6 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Bootstrap 6 Flexbox Layout</title>
-        <!-- Bootstrap 6 CSS (v6.0.0-alpha.2) -->
         <link
             href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
             rel="stylesheet"
@@ -12,9 +11,8 @@
             crossorigin="anonymous"
         />
     </head>
-    <body class="d-flex flex-column min-dvh-100">
-        <!-- 1. Header -->
-        <header class="bg-primary text-white py-3 px-4">
+    <body class="d-flex flex-column vh-100 dvh-100 overflow-hidden">
+        <header class="bg-primary text-white py-3 px-4 flex-shrink-0">
             <div
                 class="container-fluid d-flex justify-content-between align-items-center"
             >
@@ -48,13 +46,9 @@
                 </div>
             </dialog>
         </nav>
-        <!-- 3. Middle Wrapper (Sidebar + Main Content) -->
-        <!-- Stacks vertically on mobile (flex-column), sits side-by-side on medium+ screens (md:flex-row) -->
-        <div class="d-flex flex-column md:flex-row flex-grow-1">
-            <!-- Sidebar -->
+        <div class="row g-0 flex-grow-1 overflow-hidden">
             <aside
-                class="bg-light border-end p-4 flex-shrink-0 d-flex flex-column"
-                style="min-width: 250px"
+                class="col-12 md:col-2 max-h-100 overflow-auto bg-light border-end p-3 d-flex flex-column"
             >
                 <h2 class="h6 text-uppercase text-muted mb-3">Sidebar Menu</h2>
                 <ul class="nav flex-column gap-1">
@@ -76,8 +70,7 @@
                     <p class="small text-muted mb-0">Sidebar placeholder text</p>
                 </div>
             </aside>
-            <!-- Main Content -->
-            <main class="flex-grow-1 p-4">
+            <main class="col max-h-100 overflow-auto p-4">
                 <h2 class="h4 mb-3">Main Content Area</h2>
                 <p>
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
@@ -93,8 +86,9 @@
                 </p>
             </main>
         </div>
-        <!-- 4. Footer -->
-        <footer class="bg-dark text-white text-center py-3 px-4 mt-auto">
+        <footer
+            class="bg-dark text-white text-center py-3 px-4 mt-auto flex-shrink-0"
+        >
             <div
                 class="container-fluid d-flex flex-column sm:flex-row justify-content-between align-items-center gap-2"
             >
@@ -102,7 +96,6 @@
                 <span class="small text-secondary">Privacy Policy • Terms of Service</span>
             </div>
         </footer>
-        <!-- Bootstrap 6 JS Bundle -->
         <script
             type="module"
             src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
